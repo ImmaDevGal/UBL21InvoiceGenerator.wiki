@@ -1,0 +1,1 @@
+![2.1 UBL Invoice Generator Diagram Class](http://yuml.me/278ed77e.png)
